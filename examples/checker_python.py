@@ -16,7 +16,7 @@ headers = {
 # headers = {"x-rapidapi-key": "YOUR_RAPIDAPI_KEY", "x-rapidapi-host": "social-media-scanner1.p.rapidapi.com", "Content-Type": "application/json"}
 
 payload = {
-    "input": "test@gmail.com",
+    "input": "lille_lineo",
     "programs": ["facebook", "google", "instagram", "snapchat", "x", "microsoft"]
 }
 
