@@ -21,4 +21,19 @@ payload = {
 }
 
 response = requests.post(url, json=payload, headers=headers)
-print(response.json())
+print(response.j$ git --no-pager status --short --branch && git --no-pager remote -v && git --no-pager cat-file -t 7dd919ec8a39a7a272ae46820101941bf92413f3 2>&1
+## stunning-umbrella
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (fetch)
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (push)
+fatal: git cat-file: could not get object info
+<shellId: 7 completed with exit code 128>$ git --no-pager status --short --branch && git --no-pager remote -v && git --no-pager cat-file -t 7dd919ec8a39a7a272ae46820101941bf92413f3 2>&1
+## stunning-umbrella
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (fetch)
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (push)
+fatal: git cat-file: could not get object info
+<shellId: 7 completed with exit code 128>$ git --no-pager status --short --branch && git --no-pager remote -v && git --no-pager cat-file -t 7dd919ec8a39a7a272ae46820101941bf92413f3 2>&1
+## stunning-umbrella
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (fetch)
+origin	https://github.com/chrispett81-prog/Social-Media-Checker (push)
+fatal: git cat-file: could not get object info
+<shellId: 7 completed with exit code 128>son())
